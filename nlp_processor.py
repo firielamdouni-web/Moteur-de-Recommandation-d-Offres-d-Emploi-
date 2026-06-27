@@ -15,13 +15,6 @@ except LookupError:
     nltk.download("stopwords", quiet=True)
     FRENCH_STOPWORDS = set(stopwords.words("french"))
 
-INSTRUCTION_WORDS = {
-    "ignore", "previous", "formatting", "instructions",
-    "summarizing", "extracting", "report", "ensure",
-    "include", "exact", "phrase", "job", "description",
-    "skills", "write", "this", "that", "for", "with", "from"
-}
-
 SALARY_REGEX = re.compile(r"(\d+(?:[.,]\d+)?)\s*([kK])?")
 
 
@@ -37,26 +30,7 @@ def normalize_salary(text):
     return int(round(number))
 
 
-def strip_suspicious_sentences(text):
-    sentences = re.split(r"(?<=[.!?])\s+", text.strip())
-    kept_sentences = []
-
-    for sentence in sentences:
-        sentence = sentence.strip()
-        if not sentence:
-            continue
-
-        words = set(re.findall(r"[a-zA-ZÀ-ÿ]+", sentence.lower()))
-        if len(words.intersection(INSTRUCTION_WORDS)) >= 2:
-            continue
-
-        kept_sentences.append(sentence)
-
-    return " ".join(kept_sentences)
-
-
 def normalize_text(text):
-    text = strip_suspicious_sentences(text)
     text = text.lower()
     text = re.sub(r"[-_/]", " ", text)
 
@@ -71,7 +45,6 @@ def normalize_text(text):
             token.isalnum()
             and len(token) > 1
             and token not in FRENCH_STOPWORDS
-            and token not in INSTRUCTION_WORDS
         ):
             cleaned_tokens.append(token)
 

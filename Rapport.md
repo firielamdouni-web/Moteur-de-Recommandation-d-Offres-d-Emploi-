@@ -51,7 +51,7 @@ Cette logique permet de traiter plusieurs formats rencontrés dans les annonces,
 
 **2. Choix des outils NLP**
 J’ai utilisé la bibliothèque NLTK pour récupérer la liste des stopwords français avec `stopwords.words("french")`.
-Pour la tokenisation, j’ai gardé une méthode simple et contrôlée, car les descriptions sont assez courtes et répétitives. Le pipeline suit donc les étapes suivantes : mise en minuscules, suppression de la ponctuation, découpage en tokens avec `split()`, retrait des stopwords, puis filtrage des mots parasites liés aux consignes cachées.
+Pour la tokenisation, j’ai gardé une méthode simple et contrôlée, car les descriptions sont assez courtes et répétitives. Le pipeline suit donc les étapes suivantes : mise en minuscules, suppression de la ponctuation, découpage en tokens avec `split()`, retrait des stopwords, puis filtrage des mots trop génériques.
 
 J’ai choisi NLTK parce que c’est léger, suffisant pour ce type de nettoyage lexical, et plus simple qu’un modèle spaCy pour ce projet. Pour ce contexte, je voulais surtout une tokenisation propre et lisible avant le calcul TF-IDF.
 

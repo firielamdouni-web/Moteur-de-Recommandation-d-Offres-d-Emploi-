@@ -1,22 +1,11 @@
 import json
 import os
-import re
 import time
 
 import requests
 from bs4 import BeautifulSoup
 
 BASE_URL = "https://www-inf.telecom-sudparis.eu/COURS/CSC4538/Supports/"
-
-INSTRUCTION_WORDS = {
-    "ignore", "previous", "formatting", "instructions",
-    "summarizing", "extracting", "report", "ensure",
-    "include", "exact", "phrase", "job", "description",
-    "skills", "write", "this", "that", "for", "with", "from"
-}
-
-SENTENCE_SPLIT = re.compile(r"(?<=[.!?])\s+")
-WORD_RE = re.compile(r"[a-zA-ZÀ-ÿ]+")
 
 
 def clean_text(text):
@@ -49,9 +38,11 @@ def get_clean_text(tag):
 
     soup = BeautifulSoup(str(tag), "html.parser")
 
+    # Supprime les scripts et styles (polluent le texte)
     for node in soup.find_all(["script", "style", "noscript"]):
         node.decompose()
 
+    # Supprime les éléments stylés comme invisibles (display:none, opacity, etc.)
     for node in soup.find_all(True):
         style = node.get("style", "").lower()
         classes = " ".join(node.get("class", [])).lower()
@@ -59,32 +50,17 @@ def get_clean_text(tag):
         if (
             "display:none" in style
             or "visibility:hidden" in style
-            or "opacity:0" in style
+            or "opacity" in style  # ← Match opacity:0, opacity:0.01, etc.
+            or "font-size:0" in style
+            or "font-size:1px" in style
+            or "width:1px" in style
+            or "height:1px" in style
+            or "overflow:hidden" in style
             or "sr-only" in classes
         ):
             node.decompose()
 
     return clean_text(soup.get_text(" ", strip=True))
-
-
-def sentence_looks_suspicious(sentence):
-    words = set(WORD_RE.findall(sentence.lower()))
-    return len(words.intersection(INSTRUCTION_WORDS)) >= 2
-
-
-def strip_suspicious_sentences(text):
-    sentences = SENTENCE_SPLIT.split(text.strip())
-    kept_sentences = []
-
-    for sentence in sentences:
-        sentence = sentence.strip()
-        if not sentence:
-            continue
-        if sentence_looks_suspicious(sentence):
-            continue
-        kept_sentences.append(sentence)
-
-    return clean_text(" ".join(kept_sentences))
 
 
 def parse_offers(html):
@@ -111,8 +87,6 @@ def parse_offers(html):
 
             if len(text) > len(description):
                 description = text
-
-        description = strip_suspicious_sentences(description)
 
         if offer_id:
             offers.append(
