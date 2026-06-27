@@ -1,0 +1,902 @@
+[
+  {
+    "id_offre": "famdouni_1",
+    "titre": "Ingénieur Big Data",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur regex, git, nosql. La connaissance de les expressions régulières fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 38600 EUR"
+  },
+  {
+    "id_offre": "famdouni_2",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : numpy, git, transformers. La connaissance de le scraping web fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 61k€"
+  },
+  {
+    "id_offre": "famdouni_3",
+    "titre": "Data Scientist",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous participerez à la refonte de notre système central. Stack technique exigée : bash, kubernetes, scala, spacy, fastapi, mongodb. Des notions en le scraping web sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 71300 euros"
+  },
+  {
+    "id_offre": "famdouni_4",
+    "titre": "Architecte Cloud",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur nlp, kubernetes, api, python, spacy. La connaissance de l'analyse de réseau fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 46900 €/an"
+  },
+  {
+    "id_offre": "famdouni_5",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant api, spacy, nosql, scikit-learn, nlp. Une première expérience avec l'analyse de réseau sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 46k€"
+  },
+  {
+    "id_offre": "famdouni_6",
+    "titre": "Développeur Backend",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : flask, elasticsearch, hadoop, api, kubernetes, transformers. Des notions en l'analyse de réseau sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 50600 €/an"
+  },
+  {
+    "id_offre": "famdouni_7",
+    "titre": "Ingénieur Big Data",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Le poste requiert une maîtrise absolue de bash, flask, nosql afin de garantir la scalabilité de nos services. Des notions en la visualisation de données sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 51k€"
+  },
+  {
+    "id_offre": "famdouni_8",
+    "titre": "Architecte Cloud",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de java, transformers, spacy, docker, gcp afin de garantir la scalabilité de nos services. La connaissance de l'analyse de réseau fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 37 K euros"
+  },
+  {
+    "id_offre": "famdouni_9",
+    "titre": "Data Scientist",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Au quotidien, vous manipulerez flask, machine learning, elasticsearch pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 33400 euros"
+  },
+  {
+    "id_offre": "famdouni_10",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : regex, fastapi, flask. Des notions en le scraping web sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 46900 €/an"
+  },
+  {
+    "id_offre": "famdouni_11",
+    "titre": "Tech Lead Data",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur hadoop, aws, scala. Une première expérience avec l'architecture microservices sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 52800 €/an"
+  },
+  {
+    "id_offre": "famdouni_12",
+    "titre": "Développeur Python",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez gcp, nosql, statistiques, flask, fastapi, bash pour extraire de la valeur de nos corpus textuels massifs. La connaissance de la visualisation de données fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 45300 €/an"
+  },
+  {
+    "id_offre": "famdouni_13",
+    "titre": "Développeur Python",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant scala, regex, hadoop, git, django, machine learning. Des notions en le déploiement cloud sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 63500 €/an"
+  },
+  {
+    "id_offre": "famdouni_14",
+    "titre": "Développeur Backend",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant spacy, spark, scala, elasticsearch, java, flask. Des notions en l'architecture microservices sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 56k€"
+  },
+  {
+    "id_offre": "famdouni_15",
+    "titre": "Ingénieur Big Data",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur spacy, machine learning, numpy, nlp, azure, gcp. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 72900 euros"
+  },
+  {
+    "id_offre": "famdouni_16",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Le poste requiert une maîtrise absolue de fastapi, java, docker, spark, regex afin de garantir la scalabilité de nos services. Vous serez également amené à monter en compétence sur les méthodologies agiles.",
+    "salaire_brut": "Rémunération : 56k€"
+  },
+  {
+    "id_offre": "famdouni_17",
+    "titre": "Data Scientist",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de statistiques, django, aws, scala afin de garantir la scalabilité de nos services. Vous serez également amené à monter en compétence sur la visualisation de données.",
+    "salaire_brut": "Rémunération : Rémunération : 54500 EUR"
+  },
+  {
+    "id_offre": "famdouni_18",
+    "titre": "Développeur Python",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : sql, fastapi, bash. La connaissance de le déploiement cloud fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 59400 euros"
+  },
+  {
+    "id_offre": "famdouni_19",
+    "titre": "Ingénieur Big Data",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez elasticsearch, sql, kubernetes, fastapi, git pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec les expressions régulières sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 42 K euros"
+  },
+  {
+    "id_offre": "famdouni_20",
+    "titre": "Data Scientist",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous participerez à la refonte de notre système central. Stack technique exigée : pytorch, regex, mongodb. Des notions en le scraping web sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 43500 EUR"
+  },
+  {
+    "id_offre": "famdouni_21",
+    "titre": "Data Scientist",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : mongodb, scikit-learn, python, pandas, machine learning, aws. Des notions en le DevOps sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 51500€"
+  },
+  {
+    "id_offre": "famdouni_22",
+    "titre": "Architecte Cloud",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Le poste requiert une maîtrise absolue de java, docker, spark afin de garantir la scalabilité de nos services. Vous serez également amené à monter en compétence sur l'architecture microservices.",
+    "salaire_brut": "Rémunération : 51500€"
+  },
+  {
+    "id_offre": "famdouni_23",
+    "titre": "Ingénieur Data & IA",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant pandas, numpy, elasticsearch, nosql, api, hadoop. Vous serez également amené à monter en compétence sur les expressions régulières.",
+    "salaire_brut": "Rémunération : Package : 59900 €/an"
+  },
+  {
+    "id_offre": "famdouni_24",
+    "titre": "Développeur Backend",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : aws, gcp, pytorch. Des notions en l'architecture microservices sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 47000 EUR"
+  },
+  {
+    "id_offre": "famdouni_25",
+    "titre": "Tech Lead Data",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Le poste requiert une maîtrise absolue de machine learning, regex, fastapi, statistiques, pandas, python afin de garantir la scalabilité de nos services. La connaissance de les expressions régulières fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 63 K euros"
+  },
+  {
+    "id_offre": "famdouni_26",
+    "titre": "Ingénieur Big Data",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Le poste requiert une maîtrise absolue de kubernetes, nosql, numpy, fastapi, machine learning, bash afin de garantir la scalabilité de nos services. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 60000 €/an"
+  },
+  {
+    "id_offre": "famdouni_27",
+    "titre": "Ingénieur Big Data",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur java, hadoop, docker, spacy, gcp, git. Des notions en le déploiement cloud sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 47900 €/an"
+  },
+  {
+    "id_offre": "famdouni_28",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Le poste requiert une maîtrise absolue de api, nlp, java, nosql, mongodb afin de garantir la scalabilité de nos services. La connaissance de l'analyse de réseau fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 61800 EUR"
+  },
+  {
+    "id_offre": "famdouni_29",
+    "titre": "Consultant BI",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant nosql, spark, machine learning, mongodb, scikit-learn, transformers. Vous serez également amené à monter en compétence sur l'analyse de réseau.",
+    "salaire_brut": "Rémunération : Rémunération : 53300 EUR"
+  },
+  {
+    "id_offre": "famdouni_30",
+    "titre": "Développeur Backend",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur django, git, elasticsearch. La connaissance de la sécurité informatique fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 40k€"
+  },
+  {
+    "id_offre": "famdouni_31",
+    "titre": "Consultant BI",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Au quotidien, vous manipulerez bash, django, pytorch, python pour extraire de la valeur de nos corpus textuels massifs. Des notions en les méthodologies agiles sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 56000 EUR"
+  },
+  {
+    "id_offre": "famdouni_32",
+    "titre": "Tech Lead Data",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur django, git, mongodb, bash, scikit-learn. Vous serez également amené à monter en compétence sur le DevOps.",
+    "salaire_brut": "Rémunération : 38900 euros"
+  },
+  {
+    "id_offre": "famdouni_33",
+    "titre": "Data Scientist",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : regex, hadoop, machine learning, python, fastapi. Une première expérience avec l'architecture microservices sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 71 K euros"
+  },
+  {
+    "id_offre": "famdouni_34",
+    "titre": "Développeur Python",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Au quotidien, vous manipulerez pytorch, bash, transformers, hadoop, statistiques, git pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec les expressions régulières sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 49600€"
+  },
+  {
+    "id_offre": "famdouni_35",
+    "titre": "Data Scientist",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : numpy, docker, git. Une première expérience avec l'analyse de réseau sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 38600 €/an"
+  },
+  {
+    "id_offre": "famdouni_36",
+    "titre": "Architecte Cloud",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Le poste requiert une maîtrise absolue de azure, flask, sql afin de garantir la scalabilité de nos services. Des notions en la sécurité informatique sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 40 K euros"
+  },
+  {
+    "id_offre": "famdouni_37",
+    "titre": "Développeur Python",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez transformers, fastapi, spacy, regex, pytorch pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur les expressions régulières.",
+    "salaire_brut": "Rémunération : 72100 euros"
+  },
+  {
+    "id_offre": "famdouni_38",
+    "titre": "Ingénieur Big Data",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Le poste requiert une maîtrise absolue de statistiques, git, machine learning, regex afin de garantir la scalabilité de nos services. Des notions en le scraping web sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 52800 euros"
+  },
+  {
+    "id_offre": "famdouni_39",
+    "titre": "Ingénieur Data & IA",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de nlp, fastapi, azure, mongodb, docker afin de garantir la scalabilité de nos services. Des notions en la sécurité informatique sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 58400 euros"
+  },
+  {
+    "id_offre": "famdouni_40",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur regex, fastapi, kubernetes, api, git. Des notions en les expressions régulières sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 59000 EUR"
+  },
+  {
+    "id_offre": "famdouni_41",
+    "titre": "Consultant BI",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant spark, git, mongodb, scala, azure. Vous serez également amené à monter en compétence sur le déploiement cloud.",
+    "salaire_brut": "Rémunération : Package : 58400 €/an"
+  },
+  {
+    "id_offre": "famdouni_42",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant fastapi, docker, elasticsearch, api, flask, scikit-learn. Des notions en les méthodologies agiles sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 51100 EUR"
+  },
+  {
+    "id_offre": "famdouni_43",
+    "titre": "Développeur Python",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Au quotidien, vous manipulerez gcp, flask, regex, nosql, statistiques, scala pour extraire de la valeur de nos corpus textuels massifs. Des notions en les expressions régulières sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 54 K euros"
+  },
+  {
+    "id_offre": "famdouni_44",
+    "titre": "Tech Lead Data",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur java, azure, spark, sql, statistiques. La connaissance de le scraping web fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 65000 euros"
+  },
+  {
+    "id_offre": "famdouni_45",
+    "titre": "Consultant BI",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur nlp, pytorch, kubernetes. Vous serez également amené à monter en compétence sur le DevOps.",
+    "salaire_brut": "Rémunération : 51 K euros"
+  },
+  {
+    "id_offre": "famdouni_46",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Au quotidien, vous manipulerez hadoop, aws, django, api, kubernetes pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec les méthodologies agiles sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 40200 €/an"
+  },
+  {
+    "id_offre": "famdouni_47",
+    "titre": "Ingénieur Data & IA",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : mongodb, elasticsearch, flask. Une première expérience avec la sécurité informatique sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 45 K euros"
+  },
+  {
+    "id_offre": "famdouni_48",
+    "titre": "Data Scientist",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Au quotidien, vous manipulerez git, aws, sql, pytorch pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec le DevOps sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 32400€"
+  },
+  {
+    "id_offre": "famdouni_49",
+    "titre": "Consultant BI",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Au quotidien, vous manipulerez scikit-learn, spacy, aws, sql pour extraire de la valeur de nos corpus textuels massifs. Des notions en le déploiement cloud sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 67 K euros"
+  },
+  {
+    "id_offre": "famdouni_50",
+    "titre": "Data Analyst",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant spark, sql, flask, git, mongodb, elasticsearch. Des notions en le déploiement cloud sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 64200 EUR"
+  },
+  {
+    "id_offre": "famdouni_51",
+    "titre": "Tech Lead Data",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur aws, hadoop, elasticsearch. Vous serez également amené à monter en compétence sur le déploiement cloud.",
+    "salaire_brut": "Rémunération : Rémunération : 57100 EUR"
+  },
+  {
+    "id_offre": "famdouni_52",
+    "titre": "Développeur Python",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur kubernetes, java, bash, git, python. Une première expérience avec la sécurité informatique sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Rémunération : 47600 EUR"
+  },
+  {
+    "id_offre": "famdouni_53",
+    "titre": "Ingénieur Big Data",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant fastapi, elasticsearch, scala, statistiques. Une première expérience avec le DevOps sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 64300 €/an"
+  },
+  {
+    "id_offre": "famdouni_54",
+    "titre": "Data Analyst",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant machine learning, elasticsearch, fastapi, mongodb, java. Vous serez également amené à monter en compétence sur le scraping web.",
+    "salaire_brut": "Rémunération : 53 K euros"
+  },
+  {
+    "id_offre": "famdouni_55",
+    "titre": "Tech Lead Data",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Au quotidien, vous manipulerez fastapi, elasticsearch, transformers pour extraire de la valeur de nos corpus textuels massifs. La connaissance de les expressions régulières fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 40600 EUR"
+  },
+  {
+    "id_offre": "famdouni_56",
+    "titre": "Ingénieur Data & IA",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : api, scikit-learn, machine learning, nosql. Vous serez également amené à monter en compétence sur le scraping web.",
+    "salaire_brut": "Rémunération : Rémunération : 52300 EUR"
+  },
+  {
+    "id_offre": "famdouni_57",
+    "titre": "Développeur Python",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : hadoop, sql, regex, api, nlp. Des notions en le DevOps sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 33100 EUR"
+  },
+  {
+    "id_offre": "famdouni_58",
+    "titre": "Consultant BI",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : scikit-learn, kubernetes, scala. Des notions en les méthodologies agiles sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 42k€"
+  },
+  {
+    "id_offre": "famdouni_59",
+    "titre": "Architecte Cloud",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de spark, nosql, python, gcp, sql afin de garantir la scalabilité de nos services. Des notions en le DevOps sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 68900 €/an"
+  },
+  {
+    "id_offre": "famdouni_60",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous participerez à la refonte de notre système central. Stack technique exigée : scikit-learn, kubernetes, elasticsearch, docker, aws. Une première expérience avec l'architecture microservices sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 39600 €/an"
+  },
+  {
+    "id_offre": "famdouni_61",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous participerez à la refonte de notre système central. Stack technique exigée : pandas, django, azure, scikit-learn, machine learning. Une première expérience avec le déploiement cloud sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 35 K euros"
+  },
+  {
+    "id_offre": "famdouni_62",
+    "titre": "Architecte Cloud",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant regex, scikit-learn, mongodb, python. La connaissance de la visualisation de données fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 58k€"
+  },
+  {
+    "id_offre": "famdouni_63",
+    "titre": "Data Analyst",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant scala, azure, bash. La connaissance de la sécurité informatique fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 64200 EUR"
+  },
+  {
+    "id_offre": "famdouni_64",
+    "titre": "Data Analyst",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez git, pandas, python, transformers, docker pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur l'analyse de réseau.",
+    "salaire_brut": "Rémunération : 68 K euros"
+  },
+  {
+    "id_offre": "famdouni_65",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Le poste requiert une maîtrise absolue de api, flask, gcp, spark afin de garantir la scalabilité de nos services. Vous serez également amené à monter en compétence sur le déploiement cloud.",
+    "salaire_brut": "Rémunération : Package : 70500 €/an"
+  },
+  {
+    "id_offre": "famdouni_66",
+    "titre": "Architecte Cloud",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur sql, git, aws, pandas. Des notions en le DevOps sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 50700 €/an"
+  },
+  {
+    "id_offre": "famdouni_67",
+    "titre": "Consultant BI",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Le poste requiert une maîtrise absolue de sql, git, transformers, django, flask, scikit-learn afin de garantir la scalabilité de nos services. Des notions en les méthodologies agiles sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 57k€"
+  },
+  {
+    "id_offre": "famdouni_68",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous participerez à la refonte de notre système central. Stack technique exigée : gcp, fastapi, elasticsearch, machine learning, sql, azure. Vous serez également amené à monter en compétence sur la sécurité informatique.",
+    "salaire_brut": "Rémunération : Package : 49700 €/an"
+  },
+  {
+    "id_offre": "famdouni_69",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Au quotidien, vous manipulerez pytorch, gcp, statistiques, sql pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 38700€"
+  },
+  {
+    "id_offre": "famdouni_70",
+    "titre": "Tech Lead Data",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur java, sql, pandas. La connaissance de les expressions régulières fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 43 K euros"
+  },
+  {
+    "id_offre": "famdouni_71",
+    "titre": "Tech Lead Data",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : git, docker, gcp, python. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 34200 EUR"
+  },
+  {
+    "id_offre": "famdouni_72",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant api, gcp, pandas, numpy, hadoop, statistiques. Des notions en les méthodologies agiles sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 66500 €/an"
+  },
+  {
+    "id_offre": "famdouni_73",
+    "titre": "Développeur Python",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant kubernetes, gcp, python, flask. Une première expérience avec le déploiement cloud sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 48400 euros"
+  },
+  {
+    "id_offre": "famdouni_74",
+    "titre": "Tech Lead Data",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant fastapi, scala, spark, aws, scikit-learn, api. Vous serez également amené à monter en compétence sur le DevOps.",
+    "salaire_brut": "Rémunération : Package : 71200 €/an"
+  },
+  {
+    "id_offre": "famdouni_75",
+    "titre": "Data Analyst",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Le poste requiert une maîtrise absolue de numpy, api, scala afin de garantir la scalabilité de nos services. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 47500 euros"
+  },
+  {
+    "id_offre": "famdouni_76",
+    "titre": "Développeur Python",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Au quotidien, vous manipulerez nlp, gcp, azure, git pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec l'analyse de réseau sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 37200 €/an"
+  },
+  {
+    "id_offre": "famdouni_77",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Le poste requiert une maîtrise absolue de machine learning, mongodb, pandas afin de garantir la scalabilité de nos services. Une première expérience avec le DevOps sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 64k€"
+  },
+  {
+    "id_offre": "famdouni_78",
+    "titre": "Ingénieur Big Data",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur nlp, kubernetes, spacy. Vous serez également amené à monter en compétence sur le DevOps.",
+    "salaire_brut": "Rémunération : Package : 57900 €/an"
+  },
+  {
+    "id_offre": "famdouni_79",
+    "titre": "Consultant BI",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Au quotidien, vous manipulerez regex, scala, transformers, api, docker pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec le DevOps sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 57700 €/an"
+  },
+  {
+    "id_offre": "famdouni_80",
+    "titre": "Data Scientist",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de hadoop, nosql, api, spacy afin de garantir la scalabilité de nos services. Vous serez également amené à monter en compétence sur l'analyse de réseau.",
+    "salaire_brut": "Rémunération : 46300€"
+  },
+  {
+    "id_offre": "famdouni_81",
+    "titre": "Architecte Cloud",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur pandas, hadoop, git, scikit-learn. Des notions en l'architecture microservices sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 68100 euros"
+  },
+  {
+    "id_offre": "famdouni_82",
+    "titre": "Développeur Backend",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur hadoop, gcp, fastapi, docker, bash. Des notions en l'analyse de réseau sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 37300 €/an"
+  },
+  {
+    "id_offre": "famdouni_83",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de sql, azure, git afin de garantir la scalabilité de nos services. Une première expérience avec les expressions régulières sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 49k€"
+  },
+  {
+    "id_offre": "famdouni_84",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous participerez à la refonte de notre système central. Stack technique exigée : scala, nlp, azure, api, django. Vous serez également amené à monter en compétence sur l'architecture microservices.",
+    "salaire_brut": "Rémunération : 43200€"
+  },
+  {
+    "id_offre": "famdouni_85",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur sql, nosql, transformers, nlp. Des notions en les méthodologies agiles sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 32600 EUR"
+  },
+  {
+    "id_offre": "famdouni_86",
+    "titre": "Architecte Cloud",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant flask, pytorch, fastapi, docker, transformers. Une première expérience avec l'analyse de réseau sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Rémunération : 62400 EUR"
+  },
+  {
+    "id_offre": "famdouni_87",
+    "titre": "Développeur Python",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous participerez à la refonte de notre système central. Stack technique exigée : machine learning, transformers, api, flask. La connaissance de la visualisation de données fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 37 K euros"
+  },
+  {
+    "id_offre": "famdouni_88",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Au quotidien, vous manipulerez aws, elasticsearch, statistiques pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur l'architecture microservices.",
+    "salaire_brut": "Rémunération : Rémunération : 72400 EUR"
+  },
+  {
+    "id_offre": "famdouni_89",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : django, gcp, nlp, spark, api. Une première expérience avec les expressions régulières sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 60k€"
+  },
+  {
+    "id_offre": "famdouni_90",
+    "titre": "Ingénieur Data & IA",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Le poste requiert une maîtrise absolue de api, azure, pandas afin de garantir la scalabilité de nos services. Une première expérience avec le scraping web sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 57300 euros"
+  },
+  {
+    "id_offre": "famdouni_91",
+    "titre": "Développeur Backend",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur mongodb, transformers, sql. Des notions en la sécurité informatique sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 52400 €/an"
+  },
+  {
+    "id_offre": "famdouni_92",
+    "titre": "Développeur Backend",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Le poste requiert une maîtrise absolue de elasticsearch, api, statistiques afin de garantir la scalabilité de nos services. La connaissance de la sécurité informatique fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 78200 EUR"
+  },
+  {
+    "id_offre": "famdouni_93",
+    "titre": "Data Analyst",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous participerez à la refonte de notre système central. Stack technique exigée : statistiques, scala, numpy, flask, scikit-learn, spacy. La connaissance de les méthodologies agiles fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 43k€"
+  },
+  {
+    "id_offre": "famdouni_94",
+    "titre": "Consultant BI",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous participerez à la refonte de notre système central. Stack technique exigée : sql, spark, machine learning, docker, hadoop, git. La connaissance de l'analyse de réseau fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 40600 EUR"
+  },
+  {
+    "id_offre": "famdouni_95",
+    "titre": "Data Analyst",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Le poste requiert une maîtrise absolue de elasticsearch, spark, hadoop, aws, api afin de garantir la scalabilité de nos services. La connaissance de l'architecture microservices fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 48600 euros"
+  },
+  {
+    "id_offre": "famdouni_96",
+    "titre": "Architecte Cloud",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez regex, flask, machine learning pour extraire de la valeur de nos corpus textuels massifs. Des notions en les méthodologies agiles sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 69300 EUR"
+  },
+  {
+    "id_offre": "famdouni_97",
+    "titre": "Ingénieur Data & IA",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez nlp, azure, elasticsearch, spacy, kubernetes, regex pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec le déploiement cloud sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 37k€"
+  },
+  {
+    "id_offre": "famdouni_98",
+    "titre": "Ingénieur Big Data",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez machine learning, aws, nlp, bash pour extraire de la valeur de nos corpus textuels massifs. La connaissance de la visualisation de données fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 71 K euros"
+  },
+  {
+    "id_offre": "famdouni_99",
+    "titre": "Développeur Backend",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez hadoop, machine learning, api, pytorch, java, bash pour extraire de la valeur de nos corpus textuels massifs. La connaissance de le scraping web fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 71100€"
+  },
+  {
+    "id_offre": "famdouni_100",
+    "titre": "Ingénieur Big Data",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Le poste requiert une maîtrise absolue de pytorch, gcp, api, hadoop afin de garantir la scalabilité de nos services. Une première expérience avec les expressions régulières sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 62 K euros"
+  },
+  {
+    "id_offre": "famdouni_101",
+    "titre": "Data Scientist",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez azure, python, git, java, spacy pour extraire de la valeur de nos corpus textuels massifs. La connaissance de le déploiement cloud fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 51000€"
+  },
+  {
+    "id_offre": "famdouni_102",
+    "titre": "Développeur Backend",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous participerez à la refonte de notre système central. Stack technique exigée : pandas, kubernetes, fastapi, numpy, java, gcp. Une première expérience avec le DevOps sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 48k€"
+  },
+  {
+    "id_offre": "famdouni_103",
+    "titre": "Architecte Cloud",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Le poste requiert une maîtrise absolue de aws, fastapi, numpy, pandas, spacy afin de garantir la scalabilité de nos services. Des notions en les expressions régulières sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 61800 EUR"
+  },
+  {
+    "id_offre": "famdouni_104",
+    "titre": "Data Scientist",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : regex, aws, statistiques, spark, git, spacy. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 69000€"
+  },
+  {
+    "id_offre": "famdouni_105",
+    "titre": "Consultant BI",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Au quotidien, vous manipulerez git, kubernetes, gcp, hadoop, numpy, statistiques pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur les méthodologies agiles.",
+    "salaire_brut": "Rémunération : 57700 euros"
+  },
+  {
+    "id_offre": "famdouni_106",
+    "titre": "Ingénieur Big Data",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Au quotidien, vous manipulerez fastapi, python, bash, elasticsearch pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur les expressions régulières.",
+    "salaire_brut": "Rémunération : Package : 47200 €/an"
+  },
+  {
+    "id_offre": "famdouni_107",
+    "titre": "Architecte Cloud",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Le poste requiert une maîtrise absolue de python, machine learning, regex, django afin de garantir la scalabilité de nos services. Des notions en le scraping web sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 55100 €/an"
+  },
+  {
+    "id_offre": "famdouni_108",
+    "titre": "Data Scientist",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur fastapi, git, docker, sql, spacy, statistiques. Des notions en les méthodologies agiles sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 53000 euros"
+  },
+  {
+    "id_offre": "famdouni_109",
+    "titre": "Tech Lead Data",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur git, flask, nosql, pytorch, python. Des notions en la sécurité informatique sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 39200 euros"
+  },
+  {
+    "id_offre": "famdouni_110",
+    "titre": "Ingénieur Big Data",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur azure, machine learning, mongodb, spacy. Une première expérience avec le déploiement cloud sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 64300 €/an"
+  },
+  {
+    "id_offre": "famdouni_111",
+    "titre": "Consultant BI",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : aws, nlp, transformers, mongodb, regex, django. Vous serez également amené à monter en compétence sur le scraping web.",
+    "salaire_brut": "Rémunération : Package : 71400 €/an"
+  },
+  {
+    "id_offre": "famdouni_112",
+    "titre": "Développeur Python",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Le poste requiert une maîtrise absolue de spacy, bash, statistiques, pandas afin de garantir la scalabilité de nos services. Une première expérience avec les méthodologies agiles sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 47200 euros"
+  },
+  {
+    "id_offre": "famdouni_113",
+    "titre": "Architecte Cloud",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Le poste requiert une maîtrise absolue de gcp, nlp, pandas afin de garantir la scalabilité de nos services. La connaissance de l'architecture microservices fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 74k€"
+  },
+  {
+    "id_offre": "famdouni_114",
+    "titre": "Développeur Python",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de api, machine learning, python, flask, pandas afin de garantir la scalabilité de nos services. Vous serez également amené à monter en compétence sur les expressions régulières.",
+    "salaire_brut": "Rémunération : 60 K euros"
+  },
+  {
+    "id_offre": "famdouni_115",
+    "titre": "Ingénieur Big Data",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur elasticsearch, pandas, mongodb, api. Une première expérience avec l'analyse de réseau sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Rémunération : 54100 EUR"
+  },
+  {
+    "id_offre": "famdouni_116",
+    "titre": "Ingénieur Data & IA",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous participerez à la refonte de notre système central. Stack technique exigée : scala, regex, nosql. Vous serez également amené à monter en compétence sur le scraping web.",
+    "salaire_brut": "Rémunération : 57 K euros"
+  },
+  {
+    "id_offre": "famdouni_117",
+    "titre": "Tech Lead Data",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Le poste requiert une maîtrise absolue de aws, pandas, scala afin de garantir la scalabilité de nos services. Une première expérience avec l'analyse de réseau sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 45300 euros"
+  },
+  {
+    "id_offre": "famdouni_118",
+    "titre": "Consultant BI",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant spark, regex, mongodb, machine learning, gcp. Vous serez également amené à monter en compétence sur la sécurité informatique.",
+    "salaire_brut": "Rémunération : 50 K euros"
+  },
+  {
+    "id_offre": "famdouni_119",
+    "titre": "Développeur Backend",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous participerez à la refonte de notre système central. Stack technique exigée : spark, python, api, kubernetes. La connaissance de le déploiement cloud fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 47600€"
+  },
+  {
+    "id_offre": "famdouni_120",
+    "titre": "Développeur Backend",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur sql, numpy, statistiques. Une première expérience avec la sécurité informatique sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 69900 euros"
+  },
+  {
+    "id_offre": "famdouni_121",
+    "titre": "Tech Lead Data",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : flask, git, docker, azure. Des notions en le scraping web sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 38000 euros"
+  },
+  {
+    "id_offre": "famdouni_122",
+    "titre": "Ingénieur Data & IA",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Au quotidien, vous manipulerez spark, django, fastapi, api, statistiques pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur l'architecture microservices.",
+    "salaire_brut": "Rémunération : 34500 euros"
+  },
+  {
+    "id_offre": "famdouni_123",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Le poste requiert une maîtrise absolue de regex, spacy, flask, spark, django, python afin de garantir la scalabilité de nos services. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 60400€"
+  },
+  {
+    "id_offre": "famdouni_124",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : spacy, docker, git. Vous serez également amené à monter en compétence sur le scraping web.",
+    "salaire_brut": "Rémunération : 75 K euros"
+  },
+  {
+    "id_offre": "famdouni_125",
+    "titre": "Data Analyst",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de azure, numpy, java afin de garantir la scalabilité de nos services. Vous serez également amené à monter en compétence sur le déploiement cloud.",
+    "salaire_brut": "Rémunération : Package : 33500 €/an"
+  },
+  {
+    "id_offre": "famdouni_126",
+    "titre": "Tech Lead Data",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur regex, aws, gcp, spacy, api. Vous serez également amené à monter en compétence sur les expressions régulières.",
+    "salaire_brut": "Rémunération : 73k€"
+  },
+  {
+    "id_offre": "famdouni_127",
+    "titre": "Tech Lead Data",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur mongodb, statistiques, spacy, flask, kubernetes. La connaissance de l'analyse de réseau fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 63500€"
+  },
+  {
+    "id_offre": "famdouni_128",
+    "titre": "Ingénieur Data & IA",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : java, transformers, pandas, elasticsearch, nosql. Des notions en les méthodologies agiles sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 65k€"
+  },
+  {
+    "id_offre": "famdouni_129",
+    "titre": "Architecte Cloud",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant flask, java, pandas. La connaissance de l'architecture microservices fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 55300 euros"
+  },
+  {
+    "id_offre": "famdouni_130",
+    "titre": "Data Analyst",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Au quotidien, vous manipulerez machine learning, nlp, django, nosql, git, spacy pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec l'architecture microservices sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 41 K euros"
+  },
+  {
+    "id_offre": "famdouni_131",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Le poste requiert une maîtrise absolue de python, pandas, bash, django afin de garantir la scalabilité de nos services. Une première expérience avec l'analyse de réseau sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 66 K euros"
+  },
+  {
+    "id_offre": "famdouni_132",
+    "titre": "Consultant BI",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant elasticsearch, nosql, scikit-learn, gcp. Vous serez également amené à monter en compétence sur l'analyse de réseau.",
+    "salaire_brut": "Rémunération : 78300€"
+  },
+  {
+    "id_offre": "famdouni_133",
+    "titre": "Data Analyst",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez sql, mongodb, kubernetes, elasticsearch, hadoop pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur les expressions régulières.",
+    "salaire_brut": "Rémunération : Rémunération : 38900 EUR"
+  },
+  {
+    "id_offre": "famdouni_134",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : numpy, hadoop, statistiques, sql, gcp. La connaissance de les expressions régulières fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 65 K euros"
+  },
+  {
+    "id_offre": "famdouni_135",
+    "titre": "Architecte Cloud",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant nlp, api, git. Des notions en le déploiement cloud sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 44k€"
+  },
+  {
+    "id_offre": "famdouni_136",
+    "titre": "Tech Lead Data",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant machine learning, numpy, hadoop, java, spacy. Vous serez également amené à monter en compétence sur la sécurité informatique.",
+    "salaire_brut": "Rémunération : Package : 61100 €/an"
+  },
+  {
+    "id_offre": "famdouni_137",
+    "titre": "Ingénieur Data & IA",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Le poste requiert une maîtrise absolue de java, bash, nlp afin de garantir la scalabilité de nos services. Une première expérience avec les expressions régulières sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Rémunération : 47600 EUR"
+  },
+  {
+    "id_offre": "famdouni_138",
+    "titre": "Développeur Python",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de kubernetes, flask, machine learning afin de garantir la scalabilité de nos services. Des notions en l'analyse de réseau sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 69700€"
+  },
+  {
+    "id_offre": "famdouni_139",
+    "titre": "Ingénieur Data & IA",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur api, nlp, gcp. La connaissance de la sécurité informatique fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 60500 euros"
+  },
+  {
+    "id_offre": "famdouni_140",
+    "titre": "Ingénieur Big Data",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de statistiques, pytorch, flask, api afin de garantir la scalabilité de nos services. Des notions en l'architecture microservices sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 46500€"
+  },
+  {
+    "id_offre": "famdouni_141",
+    "titre": "Développeur Python",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant machine learning, azure, docker. Une première expérience avec le DevOps sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Rémunération : 48000 EUR"
+  },
+  {
+    "id_offre": "famdouni_142",
+    "titre": "Architecte Cloud",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous participerez à la refonte de notre système central. Stack technique exigée : java, spark, python. Vous serez également amené à monter en compétence sur la sécurité informatique.",
+    "salaire_brut": "Rémunération : Package : 55100 €/an"
+  },
+  {
+    "id_offre": "famdouni_143",
+    "titre": "Développeur Backend",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : kubernetes, python, aws. Vous serez également amené à monter en compétence sur la sécurité informatique.",
+    "salaire_brut": "Rémunération : 65500 euros"
+  },
+  {
+    "id_offre": "famdouni_144",
+    "titre": "Tech Lead Data",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur scala, python, mongodb, gcp. Des notions en le scraping web sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 66900 EUR"
+  },
+  {
+    "id_offre": "famdouni_145",
+    "titre": "Consultant BI",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant regex, aws, scikit-learn, elasticsearch, machine learning. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 37000 €/an"
+  },
+  {
+    "id_offre": "famdouni_146",
+    "titre": "Développeur Backend",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur regex, numpy, nlp, java, transformers, scala. Vous serez également amené à monter en compétence sur l'analyse de réseau.",
+    "salaire_brut": "Rémunération : 62k€"
+  },
+  {
+    "id_offre": "famdouni_147",
+    "titre": "Développeur Python",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant statistiques, scikit-learn, java, mongodb, regex. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 54100 EUR"
+  },
+  {
+    "id_offre": "famdouni_148",
+    "titre": "Data Analyst",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous participerez à la refonte de notre système central. Stack technique exigée : java, statistiques, scikit-learn. Vous serez également amené à monter en compétence sur l'analyse de réseau.",
+    "salaire_brut": "Rémunération : 71900 euros"
+  },
+  {
+    "id_offre": "famdouni_149",
+    "titre": "Ingénieur Data & IA",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous participerez à la refonte de notre système central. Stack technique exigée : flask, java, python, bash, transformers. La connaissance de le déploiement cloud fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 69400€"
+  },
+  {
+    "id_offre": "famdouni_150",
+    "titre": "Data Analyst",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Le poste requiert une maîtrise absolue de regex, docker, elasticsearch, pandas, django, numpy afin de garantir la scalabilité de nos services. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 40 K euros"
+  }
+]

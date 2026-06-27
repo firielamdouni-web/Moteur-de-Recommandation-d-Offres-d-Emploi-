@@ -1,0 +1,44 @@
+{
+  "Profil_Data": [
+    {
+      "id_offre": "famdouni_59",
+      "score": 0.3322
+    },
+    {
+      "id_offre": "famdouni_94",
+      "score": 0.311
+    },
+    {
+      "id_offre": "famdouni_142",
+      "score": 0.23
+    }
+  ],
+  "Profil_NLP": [
+    {
+      "id_offre": "famdouni_37",
+      "score": 0.3426
+    },
+    {
+      "id_offre": "famdouni_146",
+      "score": 0.2939
+    },
+    {
+      "id_offre": "famdouni_111",
+      "score": 0.2844
+    }
+  ],
+  "Profil_Backend": [
+    {
+      "id_offre": "famdouni_131",
+      "score": 0.3901
+    },
+    {
+      "id_offre": "famdouni_31",
+      "score": 0.3364
+    },
+    {
+      "id_offre": "famdouni_32",
+      "score": 0.3315
+    }
+  ]
+}
