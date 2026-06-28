@@ -4,6 +4,8 @@ Cours : CSC 4538 - Introduction à la science des données
 
 AMDOUNI Firiel
 
+---
+
 ## Exercice 1 - Collecte des données (Web Scraping)
 
 **1. Méthodologie de ciblage**  
@@ -34,6 +36,8 @@ Les deux premières offres extraites dans `outputs/raw_jobs.json` sont :
   }
 ]
 ```
+
+---
 
 ## Exercice 2 - Nettoyage et Normalisation (NLP)
 
@@ -126,6 +130,8 @@ Exemple :
 }
 ```
 
+---
+
 ## Exercice 3 - Indexation TF-IDF et Recommandation
 
 **1. Construction de l’index TF-IDF**  
@@ -147,6 +153,32 @@ où :
 - $tf(t,d)$ est le nombre d’occurrences du token $t$ dans le document $d$.
 
 Cette approche permet de donner plus de poids aux mots spécifiques d’une offre, et moins de poids aux mots trop fréquents dans tout le corpus.
+
+**Détail d'un calcul : le mot "python"**
+
+Pour illustrer le calcul du TF-IDF avec des chiffres réels, prenons le mot `python` dans l'offre `famdouni_4`.
+
+- **TF (Term Frequency)** : dans `famdouni_4`, le mot `python` apparaît 1 fois.  
+  $$tf = 1$$
+  Avec la pondération logarithmique utilisée dans le script :  
+  $$\log(1 + tf) = \log(2) \approx 0.6931$$
+
+- **DF (Document Frequency)** : d'après l'index `tfidf_index.json`, le mot `python` apparaît dans 23 offres sur 150.  
+  $$df(python) = 23$$
+
+- **IDF (Inverse Document Frequency)** :  
+  $$idf(python) = \ln\left(\frac{N}{df(python)}\right) = \ln\left(\frac{150}{23}\right) = \ln(6.5217) \approx 1.8749$$
+
+- **TF-IDF final** :  
+  $$tfidf(python, famdouni\_4) = \log(1 + tf) \times idf = 0.6931 \times 1.8749 \approx 1.2997$$
+
+On retrouve bien cette valeur dans `outputs/tfidf_index.json` :
+
+```json
+"python": {
+  "famdouni_4": 1.299749
+}
+```
 
 **2. Principe de la recommandation**  
 Une fois les documents vectorisés, j’ai défini trois profils cibles :
@@ -187,6 +219,40 @@ Pour le profil backend, les trois meilleures recommandations sont :
 
 Ce résultat est également cohérent, car ces offres sont proches d’un profil technique orienté Python, API, script et automatisation.
 
+
+**Analyse détaillée du Top 3 - Profil NLP**
+
+Le profil NLP est défini par les compétences suivantes : `python`, `transformers`, `nlp`, `pytorch`, `regex`.
+
+| Rang | Offre | Score | Titre |
+|------|-------|-------|-------|
+| 1 | `famdouni_37` | 0.3426 | Développeur Python |
+| 2 | `famdouni_146` | 0.2939 | Développeur Backend |
+| 3 | `famdouni_111` | 0.2844 | Consultant BI |
+
+**Offre `famdouni_37` (score : 0.3426)**
+
+Description brute :
+> "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez transformers, fastapi, spacy, regex, pytorch pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur les expressions régulières."
+
+→ **Analyse** : Cette offre est très pertinente pour le profil NLP. Elle contient 4 des 5 mots-clés du profil : `transformers`, `regex`, `pytorch`, et mentionne "expressions régulières" (lié à `regex`). Le score élevé de 0.3426 reflète cette forte correspondance. Seul le mot `nlp` n'apparaît pas explicitement, mais `transformers` et `pytorch` sont des outils typiquement utilisés en NLP.
+
+**Offre `famdouni_146` (score : 0.2939)**
+
+Description brute :
+> "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur regex, numpy, nlp, java, transformers, scala. Vous serez également amené à monter en compétence sur l'analyse de réseau."
+
+→ **Analyse** : Cette offre contient 3 des 5 mots-clés : `regex`, `nlp` et `transformers`. Le score de 0.2939 est cohérent, bien qu'un peu inférieur à la première offre qui en contenait 4. La présence de `numpy` et `java` n'est pas directement liée au profil NLP mais n'affecte pas négativement le score.
+
+**Offre `famdouni_111` (score : 0.2844)**
+
+Description brute :
+> "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : aws, nlp, transformers, mongodb, regex, django. Vous serez également amené à monter en compétence sur le scraping web."
+
+→ **Analyse** : Cette offre contient également 3 des 5 mots-clés : `nlp`, `transformers` et `regex`. Le score de 0.2844 est légèrement inférieur à `famdouni_146`, ce qui s'explique par le fait que les mots-clés sont présents mais avec moins de poids relatif dans le document (le texte est plus long, donc les termes sont moins concentrés).
+
+**Avis critique global** : Les trois recommandations sont pertinentes car elles partagent toutes au moins 3 mots-clés avec le profil NLP. La première offre (`famdouni_37`) est la plus cohérente avec 4 mots-clés sur 5. La limite principale du TF-IDF est qu'il reste une approche lexicale, une offre qui parlerait de "deep learning" ou "LLM" sans mentionner `pytorch` ou `transformers` ne serait pas détectée, même si le contenu est sémantiquement très proche du profil NLP.
+
 **4. Analyse des résultats**  
 L’approche TF-IDF fonctionne bien pour ce projet parce qu’elle repère les offres qui partagent explicitement des mots importants avec un profil donné.  
 Elle est simple à expliquer, facile à reproduire et adaptée à des descriptions d’offres courtes.  
@@ -199,3 +265,5 @@ Le script génère :
 
 **6. Conclusion**  
 Ce moteur de recommandation permet d’ordonner les offres selon leur proximité avec un profil de compétences. Sur mes données, les résultats obtenus sont cohérents et montrent que le classement repose bien sur les mots-clés réellement présents dans les annonces.
+
+---
